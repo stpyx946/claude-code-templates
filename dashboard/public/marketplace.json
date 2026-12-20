@@ -32,6 +32,33 @@
       "category": "productivity"
     },
     {
+      "name": "computer-use-mini",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/joenayer/computer-use-mini.git",
+        "path": "plugins/claude-directory",
+        "sha": "849b4af803dff81a0e6e82f2236d5ec0875d1cb6"
+      },
+      "displayName": "Computer Use Mini",
+      "description": "Skill and workflow guide for controlling local Linux, macOS, and Windows machines plus signed-in Chrome via the Computer Use Mini Streamable HTTP MCP server.",
+      "author": {
+        "name": "Joel Mayer",
+        "email": "joelnmayer@gmail.com"
+      },
+      "homepage": "https://joenayer.github.io/computer-use-mini/",
+      "repository": "https://github.com/joenayer/computer-use-mini",
+      "keywords": [
+        "mcp",
+        "computer-use",
+        "chrome",
+        "browser-automation",
+        "desktop-automation",
+        "streamable-http"
+      ],
+      "license": "MIT",
+      "category": "productivity"
+    },
+    {
       "name": "egm",
       "source": {
         "source": "git-subdir",
@@ -81,6 +108,58 @@
       "category": "productivity"
     },
     {
+      "name": "hushout",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/Nivethan1/hushout.git",
+        "sha": "a86c038e2804c12fddb32678a3af0bcfd0f54656"
+      },
+      "description": "Redacts secrets (exact values from your local .env files plus common key formats) from successful tool output before Claude sees it, blocks prompts that contain secrets or attach secret files, asks before redaction markers are written to files, and warns when a failed tool call exposed a secret. Local-only, no network.",
+      "author": {
+        "name": "Nivethan Karalasingam",
+        "url": "https://github.com/Nivethan1"
+      },
+      "homepage": "https://github.com/Nivethan1/hushout",
+      "repository": "https://github.com/Nivethan1/hushout",
+      "keywords": [
+        "security",
+        "secrets",
+        "redaction",
+        "hooks",
+        "dotenv"
+      ],
+      "license": "MIT",
+      "category": "security"
+    },
+    {
+      "name": "nextshift",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/NoxDuo/nextshift.git",
+        "sha": "69cfe2005b9c49e7178f58cc4129be0a0e17fc03"
+      },
+      "displayName": "nextshift",
+      "description": "Hand over between Claude Code sessions like a shift change: a small state file in your repo, a resume briefing at session start, and checkpoints before limits, compaction or exit.",
+      "author": {
+        "name": "Unthinkable (Florian Gresak)",
+        "url": "https://unthinkable-epq.pages.dev"
+      },
+      "homepage": "https://github.com/NoxDuo/nextshift",
+      "repository": "https://github.com/NoxDuo/nextshift",
+      "keywords": [
+        "handoff",
+        "resume",
+        "session",
+        "state",
+        "long-running",
+        "autonomous",
+        "checkpoint",
+        "usage-limits"
+      ],
+      "license": "MIT",
+      "category": "productivity"
+    },
+    {
       "name": "o-plus-plus",
       "source": {
         "source": "git-subdir",
@@ -107,6 +186,33 @@
       ],
       "license": "Apache-2.0",
       "category": "productivity"
+    },
+    {
+      "name": "openclips",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/openclips/skills.git",
+        "path": "plugins/openclips",
+        "sha": "22e95c254d68a6f1705e5a21285405be0f42bc59"
+      },
+      "description": "Produce brand-consistent videos, short-form reels, thumbnails, static posts, and carousels in any language via the 9-tool OpenClips MCP server with exact upfront cost estimates and OpenClips Memory self-improvement.",
+      "author": {
+        "name": "OpenClips",
+        "url": "https://openclips.ai"
+      },
+      "homepage": "https://openclips.ai",
+      "repository": "https://github.com/openclips/skills",
+      "keywords": [
+        "openclips",
+        "video",
+        "reels",
+        "social-posts",
+        "carousels",
+        "thumbnails",
+        "mcp"
+      ],
+      "license": "MIT",
+      "category": "design"
     },
     {
       "name": "pdftomarkdown",
@@ -156,6 +262,105 @@
       ],
       "license": "Apache-2.0",
       "category": "quality-gates"
+    },
+    {
+      "name": "red-first-review",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/tonydzi/agent-plugins.git",
+        "path": "plugins/red-first-review",
+        "sha": "16eb6879955ee414ebdda83b8a8bb55b011b2451"
+      },
+      "description": "Review a pull request by measuring which of its guards its own test suite actually catches: neutralise each guard one at a time, rerun the suite, report every survivor with a paste-ready test that is proven red for the right reason. Instructions only, no scripts.",
+      "author": {
+        "name": "Anton Dziatkovskii",
+        "url": "https://github.com/tonydzi"
+      },
+      "keywords": [
+        "code-review",
+        "mutation-testing",
+        "pull-request",
+        "regression-test",
+        "test-quality"
+      ],
+      "homepage": "https://www.aitmpl.com/component/plugins/quality-gates/red-first-review",
+      "repository": "https://github.com/tonydzi/agent-plugins",
+      "license": "MIT",
+      "category": "quality-gates"
+    },
+    {
+      "name": "senpi-agent",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/Senpi-ai/senpi-plugin.git",
+        "sha": "f731efb2780d788bc9a275ca0709039b73b58454"
+      },
+      "displayName": "Senpi — AI Quant",
+      "description": "Turn your AI assistant into your AI quant researcher for perpetual futures markets. Read the day's market pulse, scan for signals and anomalies, see where smart money is positioned, research and compare Hyperliquid traders, score any wallet with the Quant Desk, browse Senpi's strategy catalog, review your portfolio and trade history, and run simulations, which trade virtual money and use your Senpi credits. Nothing here trades real money, moves funds or takes a strategy live.",
+      "author": {
+        "name": "Senpi",
+        "url": "https://senpi.ai"
+      },
+      "homepage": "https://senpi.ai/connectors",
+      "repository": "https://github.com/Senpi-ai/senpi-plugin",
+      "keywords": [
+        "senpi",
+        "senpi ai",
+        "hypersim",
+        "paper trading",
+        "crypto paper trading",
+        "hyperliquid paper trading",
+        "trading simulator",
+        "simulated trading",
+        "hyperliquid",
+        "crypto trading",
+        "ai trading",
+        "quant trading",
+        "perps",
+        "perpetual futures",
+        "trading strategies",
+        "smart money",
+        "whale tracker",
+        "crypto whales",
+        "wallet tracker",
+        "top traders",
+        "hyperliquid leaderboard",
+        "open interest",
+        "funding rates",
+        "trading signals",
+        "crypto market analysis"
+      ],
+      "license": "Apache-2.0",
+      "category": "finance"
+    },
+    {
+      "name": "soccer-data",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/sports-data-hq/sportsdatahq-skills.git",
+        "path": "plugins/soccer-data",
+        "sha": "9884f9dc315ecf5675e4fd7ed4b315ba268e59fd"
+      },
+      "displayName": "StrikerAPI: soccer skills",
+      "description": "Soccer analysis skills on StrikerAPI: game previews, player and team research, and the community's standard metrics, with every number pulled live from the StrikerAPI MCP server.",
+      "author": {
+        "name": "SportsDataHQ",
+        "url": "https://sportsdatahq.com"
+      },
+      "homepage": "https://strikerapi.com/skills",
+      "repository": "https://github.com/sports-data-hq/sportsdatahq-skills",
+      "keywords": [
+        "soccer",
+        "football",
+        "premier-league",
+        "xg",
+        "fpl",
+        "mls",
+        "sports-data",
+        "strikerapi"
+      ],
+      "license": "MIT",
+      "category": "sports"
     },
     {
       "name": "stitch-build",
