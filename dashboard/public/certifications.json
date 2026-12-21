@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "lastUpdated": "2026-12-20T09:15:16Z",
+  "lastUpdated": "2026-12-21T10:24:04Z",
   "sources": [
     "Anthropic Academy",
     "Anthropic Partner Academy",
@@ -1720,7 +1720,7 @@
       "role": "Developer",
       "platform": "Microsoft Learn",
       "addedAt": "2026-11-06",
-      "verifiedAt": "2026-12-20"
+      "verifiedAt": "2026-12-21"
     },
     {
       "provider": "GitHub",
@@ -1739,7 +1739,7 @@
       "role": "Developer",
       "platform": "Microsoft Learn",
       "addedAt": "2026-11-06",
-      "verifiedAt": "2026-12-20"
+      "verifiedAt": "2026-12-21"
     },
     {
       "provider": "GitHub",
@@ -1758,7 +1758,7 @@
       "role": "Business",
       "platform": "Microsoft Learn",
       "addedAt": "2026-11-06",
-      "verifiedAt": "2026-12-20"
+      "verifiedAt": "2026-12-21"
     },
     {
       "provider": "Google Cloud",
@@ -1783,7 +1783,7 @@
         "currency": "USD"
       },
       "addedAt": "2026-11-11",
-      "verifiedAt": "2026-12-20"
+      "verifiedAt": "2026-12-21"
     },
     {
       "provider": "Google Cloud",
@@ -1808,7 +1808,7 @@
         "currency": "USD"
       },
       "addedAt": "2026-11-11",
-      "verifiedAt": "2026-12-20"
+      "verifiedAt": "2026-12-21"
     },
     {
       "provider": "Google Cloud",
@@ -1833,7 +1833,7 @@
         "currency": "USD"
       },
       "addedAt": "2026-11-11",
-      "verifiedAt": "2026-12-20"
+      "verifiedAt": "2026-12-21"
     }
   ]
 }
